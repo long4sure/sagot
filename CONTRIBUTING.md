@@ -1,6 +1,6 @@
-# Contributing to JCMD
+# Contributing to Sagot
 
-Thanks for your interest in contributing! JCMD is free and open source, and outside contributions are welcome.
+Thanks for your interest in contributing! Sagot is free and open source, and outside contributions are welcome.
 
 By participating in this project, you're expected to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 

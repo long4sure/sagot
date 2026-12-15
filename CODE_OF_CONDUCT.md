@@ -51,8 +51,8 @@ when an individual is officially representing the community in public spaces.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported by opening a private/confidential issue on the [JCMD
-repository](https://github.com/long4sure/JCMD), or by contacting the maintainer
+reported by opening a private/confidential issue on the [Sagot
+repository](https://github.com/long4sure/sagot), or by contacting the maintainer
 ([@long4sure](https://github.com/long4sure)) directly through GitHub. All
 complaints will be reviewed and investigated promptly and fairly.
 

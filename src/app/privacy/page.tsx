@@ -121,7 +121,7 @@ export default function PrivacyPage() {
             your account and business data be deleted, please open an issue
             on our{" "}
             <a
-              href="https://github.com/long4sure/JCMD/issues"
+              href="https://github.com/long4sure/sagot/issues"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-slate-900"
@@ -137,7 +137,7 @@ export default function PrivacyPage() {
           <p className="mt-2 leading-relaxed">
             Open an issue on{" "}
             <a
-              href="https://github.com/long4sure/JCMD"
+              href="https://github.com/long4sure/sagot"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-slate-900"
