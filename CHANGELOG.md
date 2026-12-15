@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Migrated project foundation from a static HTML site to Next.js (App Router, TypeScript, Tailwind CSS).
+- Renamed the project to Sagot: package name, README, CONTRIBUTING, and issue
+  template now say Sagot, and all repository links (README clone URL, Code of
+  Conduct, landing footer, Privacy and Terms pages) point to the new
+  `github.com/long4sure/sagot` repo. JCMD is retained as the maker credit and
+  copyright holder.
+
+### Removed
+- `CNAME` file (the old `jcmd.online` custom-domain record).
 
 ### Added
 - Supabase (`@supabase/supabase-js`, `@supabase/ssr`) and Resend client dependencies.

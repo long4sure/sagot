@@ -1,4 +1,4 @@
-# JCMD
+# Sagot
 
 A free, open-source, multi-tenant business management platform. **Free and open source (MIT licensed).**
 
@@ -6,9 +6,9 @@ A free, open-source, multi-tenant business management platform. **Free and open 
 
 ---
 
-## What is JCMD
+## What is Sagot
 
-JCMD lets business owners sign up, verify their email, choose their business type, and get their own management system — with data fully isolated per business (multi-tenant, enforced at the database level).
+Sagot lets business owners sign up, verify their email, choose their business type, and get their own management system — with data fully isolated per business (multi-tenant, enforced at the database level).
 
 The goal is a free, self-serve alternative to paid ERP/POS setup for small businesses: sign up, pick your business type, and start managing inventory, sales, expenses, and staff — without paying for software or hiring anyone to set it up.
 
@@ -23,8 +23,8 @@ The goal is a free, self-serve alternative to paid ERP/POS setup for small busin
 ## Getting started locally
 
 ```bash
-git clone https://github.com/long4sure/JCMD.git
-cd JCMD
+git clone https://github.com/long4sure/sagot.git
+cd sagot
 npm install
 ```
 
