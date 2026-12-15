@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea or improvement for JCMD
+about: Suggest an idea or improvement for Sagot
 title: "[Feature]: "
 labels: enhancement
 ---

@@ -338,7 +338,7 @@ export default function Home() {
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-slate-500">
             <a
-              href="https://github.com/long4sure/JCMD"
+              href="https://github.com/long4sure/sagot"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 hover:text-slate-900"

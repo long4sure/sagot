@@ -30,12 +30,12 @@ export default function TermsPage() {
             Sagot is free, open-source software, licensed under the MIT
             License. You can read, fork, and reuse the code at{" "}
             <a
-              href="https://github.com/long4sure/JCMD"
+              href="https://github.com/long4sure/sagot"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-slate-900"
             >
-              github.com/long4sure/JCMD
+              github.com/long4sure/sagot
             </a>
             .
           </p>
@@ -100,7 +100,7 @@ export default function TermsPage() {
           <p className="mt-2 leading-relaxed">
             Open an issue on{" "}
             <a
-              href="https://github.com/long4sure/JCMD"
+              href="https://github.com/long4sure/sagot"
               target="_blank"
               rel="noopener noreferrer"
               className="underline hover:text-slate-900"
